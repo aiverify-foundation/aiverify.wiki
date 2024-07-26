@@ -1,2 +1,2 @@
 # AI Verify 2.0
-* [Software Archiecture](AI-Verify-2.0-Archiecture)
+* [Software Archiecture](AI-Verify-2.0-Architecture)
