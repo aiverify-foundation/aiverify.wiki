@@ -118,7 +118,7 @@ This page defines the various schema files related to algorithms.
       }
     },
     "output": {
-      "description": "Output algorithm for running the tests. Test arguments should be defined in output.schema.json under each algorithm",
+      "description": "Output from algorithm running. Test output schema should be defined in output.schema.json under each algorithm",
       "$comment": "AI Verify API-GW and any module that reads the output should validate the output according to output.schema.json"
     },
     "artifacts": {
