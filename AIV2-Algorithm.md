@@ -100,7 +100,7 @@ This page defines the various schema files related to algorithms.
       },
       "then": {
         "modelFile": {
-          "description": "URI of test dataset",
+          "description": "URI of model file",
           "type": "string",
           "format": "uri"
         }    
@@ -125,7 +125,7 @@ This page defines the various schema files related to algorithms.
       "description": "List the test artifacts (e.g. images) produced by the algorithm, to be upload to API-GW",
       "type": "array",
       "items": {
-        "description": "filename of the artifacts",
+        "description": "filenames of the artifacts",
         "type": "string"
       }
     }
