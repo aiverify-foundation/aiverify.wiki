@@ -28,7 +28,7 @@ This page defines the various schema files related to algorithms.
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "/aiverify.algorithm.output.schema.json",
+  "$id": "/aiverify.algorithm.testresult.schema.json",
   "title": "Algorithm Output Schema",
   "description": "AI Verify algorithm output schema",
   "type": "object",
