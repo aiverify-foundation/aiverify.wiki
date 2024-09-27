@@ -2,9 +2,47 @@
 ![Software Architecture](https://github.com/user-attachments/assets/967b4122-ae88-4cf3-ba76-56562ea7cdc9)
 
 ## Running Tests Tigger By Portal
-<img width="884" alt="image" src="https://github.com/user-attachments/assets/ddd6b99a-c6b0-42d6-9b8e-472da4e0ba0f">
+```mermaid
+sequenceDiagram
+    participant User as User
+    participant Portal as Portal
+    participant APIGateway as API-GW
+    participant Database as Portal DB
+    participant FileStorage as File Storage
+    participant TaskQueue as Task Queue
+    participant Worker as Worker
+    participant TestAlgorithm as Algorithm
+
+    User->>Portal: Run Test (algorithm id + arguments + model id + test data id)
+    Portal->>APIGateway: Run Test 
+    APIGateway->>TaskQueue: Run Test
+    TaskQueue->>Worker: Run Test
+    Worker->>TestAlgorithm: Run Test (arguments + model + test data)
+    TestAlgorithm->>TestAlgorithm: Execute test
+    TestAlgorithm-->>Worker: Test Results + Artifacts
+    Worker-->>APIGateway: Test Results + Artifacts
+    APIGateway->>Database: Store Test Results
+    APIGateway->>FileStorage: Store Test Artifacts
+    APIGateway-->>Worker: Success
+```
 
 ## Running Tests Manually
-<img width="844" alt="image" src="https://github.com/user-attachments/assets/9e9ee4cb-40fb-4229-900b-562e54565e51">
+```mermaid
+sequenceDiagram
+    participant User as Pipeline / User
+    participant TestAlgorithm as Algorithm Commandline
+    participant APIGateway as API-GW
+    participant Database as Portal DB
+    participant FileStorage as File Storage
+
+    User->>TestAlgorithm: Run Test (arguments + model + test data)
+    TestAlgorithm->>TestAlgorithm: Execute test
+    TestAlgorithm-->>User: Test Results + Artifacts
+    User->>APIGateway: Test Results + Artifacts
+    APIGateway->>Database: Store Test Results
+    APIGateway->>FileStorage: Store Test Artifacts
+    APIGateway-->>User: Success
+```
+
 
 
