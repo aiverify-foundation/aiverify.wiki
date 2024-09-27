@@ -1,5 +1,5 @@
 # Overall Software Architecture
-![image](https://github.com/user-attachments/assets/43cf5211-3dfd-4449-b844-8ab8471bbe03)
+![Software Architecture](https://github.com/user-attachments/assets/967b4122-ae88-4cf3-ba76-56562ea7cdc9)
 
 ## Running Tests Tigger By Portal
 <img width="884" alt="image" src="https://github.com/user-attachments/assets/ddd6b99a-c6b0-42d6-9b8e-472da4e0ba0f">
