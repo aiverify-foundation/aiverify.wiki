@@ -1,4 +1,5 @@
 # AI Verify 2.0
 * [Software Archiecture](AI-Verify-2.0-Architecture)
 * [Algorithm](AIV2-Algorithm)
+* [Model API](AIVT-2.0-Model-API)
 * [API Gateway](AIV2-API-Gateway)
