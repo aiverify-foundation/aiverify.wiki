@@ -146,6 +146,7 @@ This page defines the various schema files related to algorithms.
 ```
 
 **Example**
+Example of Test Result Output using Model File.
 ```json
 {
     "gid": "aiverify.stock.fairness_metrics_toolbox_for_classification",
@@ -443,5 +444,430 @@ This page defines the various schema files related to algorithms.
             }
         ]
     }
+}
+```
+
+Example of Test Result Output using Model API.
+```json
+{
+  "gid": "aiverify.stock.fairness_metrics_toolbox_for_classification",
+  "version": "0.9.0",
+  "cid": "fairness_metrics_toolbox_for_classification",
+  "start_time": "2024-07-24T09:20:24.822881",
+  "time_taken": 0,
+  "test_arguments": {
+    "testDataset": "file:///examples/data/sample_bc_credit_data.sav",
+    "groundTruthDataset": "file:///examples/data/sample_bc_credit_data.sav",
+    "groundTruth": "default",
+    "algorithmArgs": {
+      "sensitive_feature": [
+        "gender"
+      ],
+      "annotated_labels_path": "file:///examples/data/sample_bc_credit_data.sav",
+      "file_name_label": "NA"
+    },
+    "mode": "api",
+    "modelType": "classification",
+    "modelAPI": {
+      "requestConfig": {
+        "sslVerify": false,
+        "connectionTimeout": -1,
+        "rateLimit": -1,
+        "rateLimitTimeout": -1,
+        "batchLimit": -1,
+        "connectionRetries": 3,
+        "maxConnections": -1,
+        "batchStrategy": "none"
+      },
+      "response": {
+        "statusCode": 200,
+        "mediaType": "text/plain",
+        "schema": {
+          "type": "integer"
+        }
+      },
+      "openapiSchema": {
+        "openapi": "3.0.3",
+        "info": {
+          "title": "API-Based Testing",
+          "version": "1.0.0"
+        },
+        "paths": {
+          "/predict/tc005": {
+            "get": {
+              "parameters": [
+                {
+                  "in": "query",
+                  "name": "age",
+                  "required": true,
+                  "schema": {
+                    "type": "integer"
+                  }
+                },
+                {
+                  "in": "query",
+                  "name": "gender",
+                  "required": true,
+                  "schema": {
+                    "type": "integer"
+                  }
+                },
+                {
+                  "in": "query",
+                  "name": "race",
+                  "required": true,
+                  "schema": {
+                    "type": "integer"
+                  }
+                },
+                {
+                  "in": "query",
+                  "name": "income",
+                  "required": true,
+                  "schema": {
+                    "type": "integer"
+                  }
+                },
+                {
+                  "in": "query",
+                  "name": "employment",
+                  "required": true,
+                  "schema": {
+                    "type": "integer"
+                  }
+                },
+                {
+                  "in": "query",
+                  "name": "employment_length",
+                  "required": true,
+                  "schema": {
+                    "type": "integer"
+                  }
+                },
+                {
+                  "in": "query",
+                  "name": "total_donated",
+                  "required": true,
+                  "schema": {
+                    "type": "integer"
+                  }
+                },
+                {
+                  "in": "query",
+                  "name": "num_donation",
+                  "required": true,
+                  "schema": {
+                    "type": "integer"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "description": "successful operation",
+                  "content": {
+                    "text/plain": {
+                      "schema": {
+                        "type": "integer"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "servers": [
+          {
+            "url": "https://localhost:5000"
+          }
+        ]
+      },
+      "parameters": {
+        "age": "age",
+        "gender": "gender",
+        "race": "race",
+        "income": "income",
+        "employment": "employment",
+        "employment_length": "employment_length",
+        "total_donated": "total_donated_amount",
+        "num_donation": "number_of_donation"
+      }
+    }
+  },
+  "output": {
+    "sensitive_feature": [
+      "gender"
+    ],
+    "output_classes": [
+      0,
+      1
+    ],
+    "results": [
+      {
+        "True Positive Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.17026578073089702
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.19019933554817275
+          }
+        ],
+        "True Negative Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.32098765432098764
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.3132716049382716
+          }
+        ],
+        "Positive Predictive Value Parity": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.22577092511013216
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.2522026431718062
+          }
+        ],
+        "Negative Predictive Value Parity": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.2613065326633166
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.2550251256281407
+          }
+        ],
+        "False Positive Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.19675925925925927
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.16898148148148148
+          }
+        ],
+        "False Negative Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.3131229235880399
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.32641196013289037
+          }
+        ],
+        "False Discovery Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.28083700440528636
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.24118942731277532
+          }
+        ],
+        "False Omission Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.23680904522613067
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.24685929648241206
+          }
+        ],
+        "Disparate Impact": [
+          {
+            "group": [
+              0,
+              1
+            ],
+            "metric": 1.0218689431079695
+          }
+        ],
+        "Equal Selection Parity": [
+          {
+            "group": [
+              0,
+              1
+            ],
+            "metric": 12.0
+          }
+        ]
+      },
+      {
+        "True Positive Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.32098765432098764
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.3132716049382716
+          }
+        ],
+        "True Negative Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.17026578073089702
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.19019933554817275
+          }
+        ],
+        "Positive Predictive Value Parity": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.2613065326633166
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.2550251256281407
+          }
+        ],
+        "Negative Predictive Value Parity": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.22577092511013216
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.2522026431718062
+          }
+        ],
+        "False Positive Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.3131229235880399
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.32641196013289037
+          }
+        ],
+        "False Negative Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.19675925925925927
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.16898148148148148
+          }
+        ],
+        "False Discovery Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.23680904522613067
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.24685929648241206
+          }
+        ],
+        "False Omission Rate": [
+          {
+            "group": [
+              0
+            ],
+            "metric": 0.28083700440528636
+          },
+          {
+            "group": [
+              1
+            ],
+            "metric": 0.24118942731277532
+          }
+        ],
+        "Disparate Impact": [
+          {
+            "group": [
+              0,
+              1
+            ],
+            "metric": 0.9877380644400872
+          }
+        ],
+        "Equal Selection Parity": [
+          {
+            "group": [
+              0,
+              1
+            ],
+            "metric": 6.0
+          }
+        ]
+      }
+    ]
+  }
 }
 ```
