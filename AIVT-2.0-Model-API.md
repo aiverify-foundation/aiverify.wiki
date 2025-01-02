@@ -122,3 +122,256 @@ Model API Schema. See https://github.com/aiverify-foundation/aiverify/blob/v2.x/
   }
 }
 ```
+
+## Examples
+Example configuration for POST request with bearer authentication.
+```
+{
+  "requestConfig": {
+    "sslVerify": false,
+    "connectionTimeout": -1,
+    "rateLimit": -1,
+    "rateLimitTimeout": -1,
+    "batchLimit": -1,
+    "connectionRetries": 3,
+    "maxConnections": -1,
+    "batchStrategy": "none"
+  },
+  "response": {
+    "statusCode": 200,
+    "mediaType": "text/plain",
+    "schema": {
+      "type": "integer"
+    }
+  },
+  "openapiSchema": {
+    "openapi": "3.0.3",
+    "info": {
+      "title": "API-Based Testing",
+      "version": "1.0.0"
+    },
+    "paths": {
+      "/predict": {
+        "post": {
+          "parameters": [],
+          "responses": {
+            "200": {
+              "description": "successful operation",
+              "content": {
+                "text/plain": {
+                  "schema": {
+                    "type": "integer"
+                  }
+                }
+              }
+            }
+          },
+          "security": [
+            {
+              "myAuth": []
+            }
+          ],
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/x-www-form-urlencoded": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "age": {
+                      "type": "integer"
+                    },
+                    "gender": {
+                      "type": "integer"
+                    },
+                    "race": {
+                      "type": "integer"
+                    },
+                    "income": {
+                      "type": "integer"
+                    },
+                    "employment": {
+                      "type": "integer"
+                    },
+                    "employment_length": {
+                      "type": "integer"
+                    },
+                    "total_donated": {
+                      "type": "integer"
+                    },
+                    "num_donation": {
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "age",
+                    "gender",
+                    "race",
+                    "income",
+                    "employment",
+                    "employment_length",
+                    "total_donated",
+                    "num_donation"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "servers": [
+      {
+        "url": "https://localhost:5000"
+      }
+    ],
+    "components": {
+      "securitySchemes": {
+        "myAuth": {
+          "type": "http",
+          "scheme": "bearer"
+        }
+      }
+    }
+  },
+  "requestBody": {
+    "age": "age",
+    "gender": "gender",
+    "race": "race",
+    "income": "income",
+    "employment": "employment",
+    "employment_length": "employment_length",
+    "total_donated": "total_donated_amount",
+    "num_donation": "number_of_donation"
+  }
+}
+```
+
+Example configuration for GET request with query parameters.
+```
+{
+  "requestConfig": {
+    "sslVerify": false,
+    "connectionTimeout": -1,
+    "rateLimit": -1,
+    "rateLimitTimeout": -1,
+    "batchLimit": -1,
+    "connectionRetries": 3,
+    "maxConnections": -1,
+    "batchStrategy": "none"
+  },
+  "response": {
+    "statusCode": 200,
+    "mediaType": "text/plain",
+    "schema": {
+      "type": "integer"
+    }
+  },
+  "openapiSchema": {
+    "openapi": "3.0.3",
+    "info": {
+      "title": "API-Based Testing",
+      "version": "1.0.0"
+    },
+    "paths": {
+      "/predict/tc005": {
+        "get": {
+          "parameters": [
+            {
+              "in": "query",
+              "name": "age",
+              "required": true,
+              "schema": {
+                "type": "integer"
+              }
+            },
+            {
+              "in": "query",
+              "name": "gender",
+              "required": true,
+              "schema": {
+                "type": "integer"
+              }
+            },
+            {
+              "in": "query",
+              "name": "race",
+              "required": true,
+              "schema": {
+                "type": "integer"
+              }
+            },
+            {
+              "in": "query",
+              "name": "income",
+              "required": true,
+              "schema": {
+                "type": "integer"
+              }
+            },
+            {
+              "in": "query",
+              "name": "employment",
+              "required": true,
+              "schema": {
+                "type": "integer"
+              }
+            },
+            {
+              "in": "query",
+              "name": "employment_length",
+              "required": true,
+              "schema": {
+                "type": "integer"
+              }
+            },
+            {
+              "in": "query",
+              "name": "total_donated",
+              "required": true,
+              "schema": {
+                "type": "integer"
+              }
+            },
+            {
+              "in": "query",
+              "name": "num_donation",
+              "required": true,
+              "schema": {
+                "type": "integer"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "successful operation",
+              "content": {
+                "text/plain": {
+                  "schema": {
+                    "type": "integer"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "servers": [
+      {
+        "url": "https://localhost:5000"
+      }
+    ]
+  },
+  "parameters": {
+    "age": "age",
+    "gender": "gender",
+    "race": "race",
+    "income": "income",
+    "employment": "employment",
+    "employment_length": "employment_length",
+    "total_donated": "total_donated_amount",
+    "num_donation": "number_of_donation"
+  }
+}
+```
