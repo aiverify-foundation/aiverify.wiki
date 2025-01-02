@@ -106,7 +106,11 @@ This page defines the various schema files related to algorithms.
         }    
       },
       "else": {
-        "$comment": "TODO: Add reference to model api configuration specs"
+        "$comment": "Refer to model api configuration specs",
+        "modelAPI": {
+          "$ref": "/aiverify.modelapi.schema.json",
+          "description": "Model API configuration"
+        }
       },
       "required": [
         "testDataset",
