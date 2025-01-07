@@ -1,7 +1,7 @@
 # Overall Software Architecture
 ![Software Architecture](https://github.com/user-attachments/assets/967b4122-ae88-4cf3-ba76-56562ea7cdc9)
 
-## Running Tests Tigger By Portal
+## Running Tests Trigger By Portal
 ```mermaid
 sequenceDiagram
     participant User as User
