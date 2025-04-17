@@ -23,10 +23,8 @@ AI Verify Toolkit v2 introduces two modes for generating test reports, offering 
 
 # Installation Instructions
 ## Step 1: Download the Docker Compose File
-Download the `compose.yaml` file from the official repository:
-```sh
-wget https://raw.githubusercontent.com/aiverify-foundation/aiverify/refs/heads/v2.x/deployment/docker-compose/compose.yaml  
-```
+Download the `compose.yaml` file from the official [repository](https://raw.githubusercontent.com/aiverify-foundation/aiverify/refs/heads/v2.x/deployment/docker-compose/compose.yaml).
+
 **Note**: _Upon release, the link should change to `main` branch instead of `v2.x` branch._
 
 ## Step 2: Install and Start Services
