@@ -10,3 +10,4 @@
 ## Guides
 * [Plugin Migration Guide](Plugin-Migration-Guide)
 * [Quick Start Guide for AI Verify Toolkit V2](Quick-Start-Guide-for-AI-Verify-Toolkit-V2)
+* [Installation & Setup](Installation-&-Setup)
