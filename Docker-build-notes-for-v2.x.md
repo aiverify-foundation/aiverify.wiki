@@ -31,7 +31,7 @@ Build only when there are changes in the following folders:
 ## Portal
 Example Command line build:
 ```sh
-docker build -t aiverify-portal -f aiverify-portal/Dockerfile .
+docker build -t aiverify-portal -f aiverify-portal/Dockerfile --target production --no-cache .
 ```
 Build only when there are changes in the following folders:
 * aiverify-portal
