@@ -1,7 +1,7 @@
 # AI Verify 2.0
 ## Architecture and Design
 * [High Level Archiecture](AI-Verify-2.0-Architecture)
-* [AI Verify Plugins](../AI-Verify-Plugins)
+* [AI Verify Plugins](AI-Verify-Plugins)
 * [Project Folder Structure](AIV2-Project-Folder-Structure)
 * [Algorithm](AIV2-Algorithm)
 * [API Gateway](AIV2-API-Gateway)
