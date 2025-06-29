@@ -6,6 +6,7 @@
 * [Modes of Running Tests](Modes-of-Running-Tests)
 * [AI Verify 2.0 Schemas](AIV2-Schemas)
 * [Test Engine Worker](Test-Engine-Worker)
+* [Deployments](AIV2-Deployments)
 
 ## Guides
 * [Plugin Migration Guide](Plugin-Migration-Guide)
