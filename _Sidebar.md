@@ -1,6 +1,6 @@
 # AI Verify 2.0
 ## Architecture and Design
-* [Software Archiecture](AI-Verify-2.0-Architecture)
+* [High Level Archiecture](AI-Verify-2.0-Architecture)
 * [Algorithm](AIV2-Algorithm)
 * [Plugin Migration Guide](Plugin-Migration-Guide)
 * [Model API](AIVT-2.0-Model-API)
