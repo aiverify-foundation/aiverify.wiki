@@ -13,7 +13,7 @@ The [API Gateway](https://github.com/aiverify-foundation/aiverify/tree/main/aive
 The [Portal](https://github.com/aiverify-foundation/aiverify/tree/main/aiverify-portal) is the web-based user interface of AI Verify 2.0, offering users an intuitive platform to interact with the system. It communicates with the API Gateway to fetch and update data and also functions as a reverse proxy for the API Gateway. It enables users to configure tests, view results, generate reports and manage plugins through a user-friendly interface.
 
 ### Test Engine Worker
-The Test Engine Worker is designed to operate as a worker node within the AI Verify 2.0 architecture. Its primary function is to read and execute tasks from a task queue, which is managed by Valkey Stream. This setup allows for efficient and scalable processing of AI model tests, ensuring timely and accurate evaluations. The worker node executes specified tests and communicates the results back to the system, allowing user to run tests from the portal.
+The [Test Engine Worker](https://github.com/aiverify-foundation/aiverify/tree/main/aiverify-test-engine-worker) is designed to operate as a worker node within the AI Verify 2.0 architecture. Its primary function is to read and execute tasks from a task queue, which is managed by Valkey Stream. This setup allows for efficient and scalable processing of AI model tests, ensuring timely and accurate evaluations. The worker node executes specified tests and communicates the results back to the system, allowing user to run tests from the portal.
 
 
 ## Triggering Tests Through Portal
